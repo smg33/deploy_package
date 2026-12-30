@@ -1,35 +1,35 @@
 {
-  "run_at": "2026-12-28T19:37:22.662141+00:00",
+  "run_at": "2026-12-30T18:46:08.772184+00:00",
   "stores": {
     "Nike": {
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "TopCashback": "OK: 4%",
-      "RebatesMe": "OK: 6%",
-      "Rakuten": "PARSE_FAILED (fetched 1989390 chars) - kept previous value",
+      "RebatesMe": "OK: 5%",
+      "Rakuten": "PARSE_FAILED (fetched 1927890 chars) - kept previous value",
       "Mr Rebates": "OK: 3%"
     },
     "Old Navy": {
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "TopCashback": "OK: 4%",
       "RebatesMe": "OK: 8%",
-      "Rakuten": "PARSE_FAILED (fetched 1803703 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742376 chars) - kept previous value",
       "Mr Rebates": "OK: 3%"
     },
     "Lululemon": {
-      "Rakuten": "PARSE_FAILED (fetched 1903503 chars) - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 33815 chars) - kept previous value"
+      "Rakuten": "PARSE_FAILED (fetched 1842282 chars) - kept previous value",
+      "Mr Rebates": "PARSE_FAILED (fetched 33973 chars) - kept previous value"
     },
     "ASOS": {
       "TopCashback": "FETCH_FAILED - kept previous value",
       "RebatesMe": "OK: 3%",
-      "Rakuten": "PARSE_FAILED (fetched 1870915 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1870996 chars) - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Best Buy": {
       "TopCashback": "OK: 15%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Rakuten": "PARSE_FAILED (fetched 1803703 chars) - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Dell": {
@@ -37,59 +37,59 @@
       "Mr Rebates": "PARSE_FAILED (fetched 31503 chars) - kept previous value"
     },
     "Samsung": {
-      "BeFrugal": "OK: 15%",
-      "Rakuten": "PARSE_FAILED (fetched 1981029 chars) - kept previous value",
+      "BeFrugal": "OK: 10%",
+      "Rakuten": "PARSE_FAILED (fetched 1919867 chars) - kept previous value",
       "TopCashback": "OK: 2%",
       "Mr Rebates": "OK: 1%"
     },
     "Sephora": {
-      "Rakuten": "PARSE_FAILED (fetched 1982699 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1920664 chars) - kept previous value",
       "TopCashback": "OK: 4%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "RebatesMe": "OK: 3.8%",
       "Mr Rebates": "OK: 3%"
     },
     "Ulta Beauty": {
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "TopCashback": "OK: 4%",
       "RebatesMe": "OK: 6%",
       "Rakuten": "PARSE_FAILED (fetched 1803737 chars) - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 169873 chars) - kept previous value"
+      "Mr Rebates": "PARSE_FAILED (fetched 169309 chars) - kept previous value"
     },
     "Target": {
       "TopCashback": "OK: 2%",
-      "Rakuten": "PARSE_FAILED (fetched 1962490 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1962253 chars) - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 26227 chars) - kept previous value"
     },
     "Walmart": {
       "TopCashback": "OK: 8%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 2%"
     },
     "Wayfair": {
       "RebatesMe": "PARSE_FAILED (fetched 66163 chars) - kept previous value",
       "Capital One Shopping": "FETCH_FAILED - kept previous value",
-      "Rakuten": "PARSE_FAILED (fetched 1899745 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 197311 chars) - kept previous value",
-      "BeFrugal": "OK: 15%",
-      "Mr Rebates": "PARSE_FAILED (fetched 32819 chars) - kept previous value"
+      "Rakuten": "PARSE_FAILED (fetched 1838417 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 197201 chars) - kept previous value",
+      "BeFrugal": "OK: 10%",
+      "Mr Rebates": "PARSE_FAILED (fetched 32964 chars) - kept previous value"
     },
     "Home Depot": {
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "TopCashback": "OK: 10%",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Expedia": {
       "RebatesMe": "OK: 6%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "Capital One Shopping": "FETCH_FAILED - kept previous value",
-      "Rakuten": "PARSE_FAILED (fetched 1888382 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1949710 chars) - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 30259 chars) - kept previous value",
       "TopCashback": "OK: 12%"
     },
     "Booking.com": {
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "Mr Rebates": "OK: 3%"
     },
     "eBay": {
@@ -97,44 +97,44 @@
       "Mr Rebates": "OK: 1%"
     },
     "Kohl's": {
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "TopCashback": "OK: 2%",
       "Mr Rebates": "OK: 2%"
     },
     "Macy's": {
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "RebatesMe": "OK: 15%",
       "TopCashback": "OK: 12%",
-      "Rakuten": "PARSE_FAILED (fetched 1987021 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1987191 chars) - kept previous value",
       "Mr Rebates": "OK: 2%"
     },
     "Priceline": {
-      "Rakuten": "PARSE_FAILED (fetched 1879341 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1940669 chars) - kept previous value",
       "TopCashback": "OK: 8%",
       "Mr Rebates": "PARSE_FAILED (fetched 34087 chars) - kept previous value"
     },
     "Hotels.com": {
-      "Rakuten": "PARSE_FAILED (fetched 1742387 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803714 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "Mr Rebates": "OK: 5%"
+      "Mr Rebates": "OK: 8%"
     },
     "Etsy": {
-      "Rakuten": "PARSE_FAILED (fetched 1873704 chars) - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 31332 chars) - kept previous value"
+      "Rakuten": "PARSE_FAILED (fetched 1874095 chars) - kept previous value",
+      "Mr Rebates": "PARSE_FAILED (fetched 31681 chars) - kept previous value"
     },
     "CVS": {
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "Rakuten": "PARSE_FAILED (fetched 1878913 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1940808 chars) - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 21022 chars) - kept previous value"
     },
     "Zappos": {
-      "Rakuten": "PARSE_FAILED (fetched 1915645 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1915956 chars) - kept previous value",
       "Mr Rebates": "OK: 3%"
     },
     "Marriott Bonvoy": {
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 32806 chars) - kept previous value"
+      "Mr Rebates": "PARSE_FAILED (fetched 32800 chars) - kept previous value"
     },
     "Temu": {
       "RebatesMe": "OK: 50%",
@@ -146,15 +146,15 @@
     },
     "Walgreens": {
       "TopCashback": "OK: 4%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "RebatesMe": "OK: 7%",
-      "Mr Rebates": "OK: 3%"
+      "Mr Rebates": "FETCH_FAILED - kept previous value"
     },
     "Nordstrom": {
       "TopCashback": "OK: 2.4%",
       "Rakuten": "PARSE_FAILED (fetched 1919625 chars) - kept previous value",
       "RebatesMe": "OK: 3.8%",
-      "Mr Rebates": "PARSE_FAILED (fetched 31247 chars) - kept previous value"
+      "Mr Rebates": "PARSE_FAILED (fetched 31249 chars) - kept previous value"
     },
     "Gap": {
       "RebatesMe": "PARSE_FAILED (fetched 66159 chars) - kept previous value",
@@ -162,8 +162,8 @@
       "Mr Rebates": "OK: 3%"
     },
     "PetSmart": {
-      "BeFrugal": "OK: 7%",
-      "Rakuten": "PARSE_FAILED (fetched 1985931 chars) - kept previous value",
+      "BeFrugal": "OK: 10%",
+      "Rakuten": "PARSE_FAILED (fetched 1985766 chars) - kept previous value",
       "TopCashback": "OK: 4%",
       "Mr Rebates": "OK: 1%"
     },
@@ -172,8 +172,8 @@
       "Mr Rebates": "OK: 1%"
     },
     "Viator": {
-      "Rakuten": "PARSE_FAILED (fetched 1874353 chars) - kept previous value",
-      "TopCashback": "OK: 15%",
+      "Rakuten": "PARSE_FAILED (fetched 1870199 chars) - kept previous value",
+      "TopCashback": "OK: 10%",
       "Mr Rebates": "OK: 5%"
     },
     "Kiehl's": {
@@ -185,7 +185,7 @@
       "Mr Rebates": "PARSE_FAILED (fetched 28429 chars) - kept previous value"
     },
     "Alo": {
-      "Rakuten": "PARSE_FAILED (fetched 1803648 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803649 chars) - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 25450 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value"
     },
@@ -199,7 +199,7 @@
       "TopCashback": "OK: 8%"
     },
     "Vineyard Vines": {
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "Mr Rebates": "OK: 2%"
     },
     "Banana Republic": {
@@ -209,11 +209,11 @@
     "Bergdorf Goodman": {
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "RebatesMe": "OK: 6%",
-      "Rakuten": "PARSE_FAILED (fetched 1742464 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742463 chars) - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Farfetch": {
-      "Rakuten": "PARSE_FAILED (fetched 1907900 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1908204 chars) - kept previous value",
       "RebatesMe": "OK: 2%",
       "Mr Rebates": "OK: 1%"
     },
@@ -236,51 +236,51 @@
       "Mr Rebates": "OK: 1%"
     },
     "The North Face": {
-      "Rakuten": "PARSE_FAILED (fetched 1742441 chars) - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 34772 chars) - kept previous value"
+      "Rakuten": "PARSE_FAILED (fetched 1803769 chars) - kept previous value",
+      "Mr Rebates": "PARSE_FAILED (fetched 33505 chars) - kept previous value"
     },
     "Patagonia": {
-      "Rakuten": "PARSE_FAILED (fetched 1975933 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1974892 chars) - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 19899 chars) - kept previous value"
     },
     "JanSport": {
-      "Rakuten": "PARSE_FAILED (fetched 1803703 chars) - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 34985 chars) - kept previous value"
+      "Rakuten": "PARSE_FAILED (fetched 1742376 chars) - kept previous value",
+      "Mr Rebates": "PARSE_FAILED (fetched 34921 chars) - kept previous value"
     },
     "Scheels": {
-      "Rakuten": "PARSE_FAILED (fetched 1968046 chars) - kept previous value",
-      "BeFrugal": "OK: 7%",
+      "Rakuten": "PARSE_FAILED (fetched 1968089 chars) - kept previous value",
+      "BeFrugal": "OK: 10%",
       "TopCashback": "OK: 5%",
       "Mr Rebates": "OK: 1%"
     },
     "Apple": {
       "TopCashback": "OK: 4%",
-      "Rakuten": "PARSE_FAILED (fetched 1949466 chars) - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 35056 chars) - kept previous value"
+      "Rakuten": "PARSE_FAILED (fetched 1888137 chars) - kept previous value",
+      "Mr Rebates": "PARSE_FAILED (fetched 35642 chars) - kept previous value"
     },
     "Adidas": {
       "TopCashback": "OK: 5%",
-      "Rakuten": "PARSE_FAILED (fetched 1978410 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1978435 chars) - kept previous value",
       "RebatesMe": "OK: 4%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 3%"
     },
     "Staples": {
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "TopCashback": "OK: 4%",
-      "Rakuten": "PARSE_FAILED (fetched 1972094 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1972235 chars) - kept previous value",
       "RebatesMe": "OK: 1%",
       "Mr Rebates": "OK: 3%"
     },
     "Neiman Marcus": {
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "TopCashback": "OK: 6%",
-      "Rakuten": "PARSE_FAILED (fetched 1742431 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803759 chars) - kept previous value",
       "RebatesMe": "OK: 6%",
       "Mr Rebates": "OK: 1%"
     },
     "Saks Fifth Avenue": {
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "TopCashback": "OK: 6%",
       "Rakuten": "PARSE_FAILED (fetched 1742475 chars) - kept previous value",
       "RebatesMe": "OK: 4%",
@@ -288,114 +288,114 @@
     },
     "Ann Taylor": {
       "BeFrugal": "FETCH_FAILED - kept previous value",
-      "Rakuten": "PARSE_FAILED (fetched 1803725 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742398 chars) - kept previous value",
       "TopCashback": "OK: 1%",
       "RebatesMe": "OK: 1%",
       "Mr Rebates": "OK: 1%"
     },
     "Bloomingdale's": {
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "TopCashback": "OK: 4%",
       "RebatesMe": "OK: 3%",
-      "Rakuten": "PARSE_FAILED (fetched 1976864 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1916025 chars) - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Stila": {
       "Rakuten": "PARSE_FAILED (fetched 1742343 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 32111 chars) - kept previous value"
     },
     "O'Neill": {
-      "Rakuten": "PARSE_FAILED (fetched 1863004 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1926570 chars) - kept previous value",
       "TopCashback": "OK: 5%",
       "RebatesMe": "OK: 4%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 5%"
     },
     "Upwork": {
-      "Rakuten": "PARSE_FAILED (fetched 1855043 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 196716 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1854981 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 196812 chars) - kept previous value",
       "RebatesMe": "OK: 8%",
-      "BeFrugal": "OK: 7%",
-      "Mr Rebates": "PARSE_FAILED (fetched 35066 chars) - kept previous value"
+      "BeFrugal": "OK: 10%",
+      "Mr Rebates": "PARSE_FAILED (fetched 35177 chars) - kept previous value"
     },
     "e.l.f. Cosmetics": {
-      "Rakuten": "PARSE_FAILED (fetched 1803757 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742430 chars) - kept previous value",
       "TopCashback": "OK: 7%",
       "RebatesMe": "PARSE_FAILED (fetched 66169 chars) - kept previous value",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 10%"
     },
     "Quay": {
-      "Rakuten": "PARSE_FAILED (fetched 1742332 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742331 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 30857 chars) - kept previous value"
+      "Mr Rebates": "PARSE_FAILED (fetched 30977 chars) - kept previous value"
     },
     "Moen": {
-      "Rakuten": "PARSE_FAILED (fetched 1910508 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1910530 chars) - kept previous value",
       "TopCashback": "OK: 10%",
       "RebatesMe": "OK: 10%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 5%"
     },
     "TurboTax": {
-      "Rakuten": "PARSE_FAILED (fetched 1873466 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1873554 chars) - kept previous value",
       "TopCashback": "OK: 10%",
       "RebatesMe": "OK: 8%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 5%"
     },
     "Carhartt": {
-      "Rakuten": "PARSE_FAILED (fetched 1973453 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1912084 chars) - kept previous value",
       "TopCashback": "OK: 4%",
       "RebatesMe": "OK: 2.5%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 1%"
     },
     "Finish Line": {
-      "Rakuten": "PARSE_FAILED (fetched 1742408 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803736 chars) - kept previous value",
       "TopCashback": "OK: 5%",
       "RebatesMe": "OK: 5%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 4%"
     },
     "Bombas": {
-      "Rakuten": "PARSE_FAILED (fetched 1967000 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1967427 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
       "RebatesMe": "OK: 10%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 5%"
     },
     "Farm Rio": {
       "Rakuten": "PARSE_FAILED (fetched 1742375 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 205156 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 3%"
     },
     "Jimmy Choo": {
       "Rakuten": "PARSE_FAILED (fetched 1742398 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 184466 chars) - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 184615 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 3%"
     },
     "Alexandre Birman": {
-      "Rakuten": "PARSE_FAILED (fetched 1742463 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803791 chars) - kept previous value",
       "TopCashback": "OK: 6%",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 32019 chars) - kept previous value"
+      "Mr Rebates": "PARSE_FAILED (fetched 32107 chars) - kept previous value"
     },
     "AppSumo": {
-      "Rakuten": "PARSE_FAILED (fetched 1856946 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1918161 chars) - kept previous value",
       "TopCashback": "OK: 10%",
       "RebatesMe": "OK: 4%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "PARSE_FAILED (fetched 24216 chars) - kept previous value"
     },
     "Dolce Vita": {
@@ -406,255 +406,255 @@
       "Mr Rebates": "OK: 3%"
     },
     "Vivid Seats": {
-      "Rakuten": "PARSE_FAILED (fetched 1742409 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803736 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 205156 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 2%"
     },
     "NOBULL": {
-      "Rakuten": "PARSE_FAILED (fetched 1801480 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1801481 chars) - kept previous value",
       "TopCashback": "OK: 4%",
       "RebatesMe": "OK: 4%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 3%"
     },
     "Quicken": {
-      "Rakuten": "PARSE_FAILED (fetched 1911262 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1911357 chars) - kept previous value",
       "TopCashback": "OK: 5%",
       "RebatesMe": "OK: 8%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 26198 chars) - kept previous value"
     },
     "Vitamix": {
-      "Rakuten": "PARSE_FAILED (fetched 1931427 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1931475 chars) - kept previous value",
       "TopCashback": "OK: 11%",
       "RebatesMe": "OK: 1%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 3%"
     },
     "Sixt": {
-      "Rakuten": "PARSE_FAILED (fetched 1928228 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1869245 chars) - kept previous value",
       "TopCashback": "OK: 8%",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 205156 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 25703 chars) - kept previous value"
     },
     "Bobbi Brown": {
-      "Rakuten": "PARSE_FAILED (fetched 1742409 chars) - kept previous value",
-      "TopCashback": "OK: 11%",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803737 chars) - kept previous value",
+      "TopCashback": "OK: 10%",
+      "RebatesMe": "PARSE_FAILED (fetched 205156 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 3%"
     },
     "Lancome": {
-      "Rakuten": "PARSE_FAILED (fetched 1875966 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1935195 chars) - kept previous value",
       "TopCashback": "OK: 4%",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
-      "BeFrugal": "OK: 7%",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 1%"
     },
     "Maui Jim": {
-      "Rakuten": "PARSE_FAILED (fetched 1803704 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742376 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 5%"
     },
     "Blue Apron": {
-      "Rakuten": "PARSE_FAILED (fetched 1803726 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 209142 chars) - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742398 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 209238 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 205156 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 5%"
     },
     "Norton": {
-      "Rakuten": "PARSE_FAILED (fetched 1876180 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1876082 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
-      "BeFrugal": "OK: 7%",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "PARSE_FAILED (fetched 19900 chars) - kept previous value"
     },
     "FTD": {
-      "Rakuten": "PARSE_FAILED (fetched 1868219 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1868248 chars) - kept previous value",
       "TopCashback": "OK: 10%",
       "RebatesMe": "OK: 5%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 12%"
     },
     "Ticketmaster": {
-      "Rakuten": "PARSE_FAILED (fetched 1931569 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1931524 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
       "RebatesMe": "OK: 3%",
-      "BeFrugal": "OK: 7%",
-      "Mr Rebates": "PARSE_FAILED (fetched 32854 chars) - kept previous value"
+      "BeFrugal": "OK: 10%",
+      "Mr Rebates": "PARSE_FAILED (fetched 32458 chars) - kept previous value"
     },
     "Instacart": {
-      "Rakuten": "PARSE_FAILED (fetched 1938015 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1938309 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
       "RebatesMe": "OK: 8%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "PARSE_FAILED (fetched 28282 chars) - kept previous value"
     },
     "Petco": {
-      "Rakuten": "PARSE_FAILED (fetched 1975620 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1913934 chars) - kept previous value",
       "TopCashback": "OK: 6%",
       "RebatesMe": "OK: 1.6%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 1%"
     },
     "American Eagle": {
-      "Rakuten": "PARSE_FAILED (fetched 1742442 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803769 chars) - kept previous value",
       "TopCashback": "OK: 2%",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 205156 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Merit Beauty": {
-      "Rakuten": "PARSE_FAILED (fetched 1803747 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803748 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 205156 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 23334 chars) - kept previous value"
     },
     "UGG": {
-      "Rakuten": "PARSE_FAILED (fetched 1913342 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1913136 chars) - kept previous value",
       "TopCashback": "OK: 2%",
       "RebatesMe": "OK: 1%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Coach": {
-      "Rakuten": "PARSE_FAILED (fetched 1908889 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 217174 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1908851 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 217167 chars) - kept previous value",
       "RebatesMe": "PARSE_FAILED (fetched 66161 chars) - kept previous value",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "PARSE_FAILED (fetched 19053 chars) - kept previous value"
     },
     "Saatva": {
-      "Rakuten": "PARSE_FAILED (fetched 1928079 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 196862 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1927457 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 196958 chars) - kept previous value",
       "RebatesMe": "OK: 3%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "PARSE_FAILED (fetched 19882 chars) - kept previous value"
     },
     "TJ Maxx": {
-      "Rakuten": "PARSE_FAILED (fetched 1742365 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 196846 chars) - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803691 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 196839 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 46535 chars) - kept previous value"
     },
     "Grubhub": {
-      "Rakuten": "PARSE_FAILED (fetched 1926300 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1865031 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "RebatesMe": "OK: 5%",
-      "BeFrugal": "OK: 7%",
+      "RebatesMe": "OK: 8%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "PARSE_FAILED (fetched 31071 chars) - kept previous value"
     },
     "Rent the Runway": {
       "Rakuten": "PARSE_FAILED (fetched 1742453 chars) - kept previous value",
       "TopCashback": "OK: 7%",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 5%"
     },
     "Le Specs": {
-      "Rakuten": "PARSE_FAILED (fetched 1742376 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803703 chars) - kept previous value",
       "TopCashback": "OK: 5%",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 27829 chars) - kept previous value"
     },
     "Free People": {
-      "Rakuten": "PARSE_FAILED (fetched 1803737 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 208048 chars) - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742408 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 208041 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 30864 chars) - kept previous value"
+      "Mr Rebates": "PARSE_FAILED (fetched 30145 chars) - kept previous value"
     },
     "Le Creuset": {
-      "Rakuten": "PARSE_FAILED (fetched 1742398 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742396 chars) - kept previous value",
       "TopCashback": "OK: 4%",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 205156 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 3%"
     },
     "Theory": {
-      "Rakuten": "PARSE_FAILED (fetched 1965897 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1904348 chars) - kept previous value",
       "TopCashback": "OK: 7%",
       "RebatesMe": "OK: 4%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Anine Bing": {
-      "Rakuten": "PARSE_FAILED (fetched 1803726 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803725 chars) - kept previous value",
       "TopCashback": "OK: 5%",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 205156 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Tarte Cosmetics": {
-      "Rakuten": "PARSE_FAILED (fetched 1742452 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803780 chars) - kept previous value",
       "TopCashback": "OK: 15%",
       "RebatesMe": "OK: 4%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 10%"
     },
     "Brooks Running": {
-      "Rakuten": "PARSE_FAILED (fetched 1742442 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803769 chars) - kept previous value",
       "TopCashback": "OK: 13%",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Madewell": {
-      "Rakuten": "PARSE_FAILED (fetched 1902916 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1903113 chars) - kept previous value",
       "TopCashback": "OK: 3%",
       "RebatesMe": "OK: 1.5%",
-      "BeFrugal": "OK: 7%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 2%"
     },
     "On Running": {
-      "Rakuten": "PARSE_FAILED (fetched 1803726 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742397 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
-      "Mr Rebates": "PARSE_FAILED (fetched 30282 chars) - kept previous value"
+      "Mr Rebates": "PARSE_FAILED (fetched 30274 chars) - kept previous value"
     },
     "Shutterfly": {
-      "Rakuten": "PARSE_FAILED (fetched 1969793 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1908535 chars) - kept previous value",
       "TopCashback": "OK: 3%",
       "RebatesMe": "OK: 1%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "PARSE_FAILED (fetched 23817 chars) - kept previous value"
     },
     "YOOX": {
-      "Rakuten": "PARSE_FAILED (fetched 1858658 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1919985 chars) - kept previous value",
       "TopCashback": "OK: 3%",
       "RebatesMe": "PARSE_FAILED (fetched 66160 chars) - kept previous value",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 2%"
     },
     "Sunglass Hut": {
-      "Rakuten": "PARSE_FAILED (fetched 1742420 chars) - kept previous value",
-      "TopCashback": "OK: 7%",
+      "Rakuten": "PARSE_FAILED (fetched 1803747 chars) - kept previous value",
+      "TopCashback": "OK: 14%",
       "RebatesMe": "OK: 12%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 10%"
     },
     "H&M": {
-      "Rakuten": "PARSE_FAILED (fetched 1902819 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1962425 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
       "RebatesMe": "PARSE_FAILED (fetched 66158 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 32329 chars) - kept previous value"
     },
     "Bluemercury": {
-      "Rakuten": "PARSE_FAILED (fetched 1908300 chars) - kept previous value",
-      "TopCashback": "OK: 3%",
+      "Rakuten": "PARSE_FAILED (fetched 1908442 chars) - kept previous value",
+      "TopCashback": "OK: 10%",
       "RebatesMe": "OK: 8%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 6%"
     },
     "Jos. A. Bank": {
@@ -665,170 +665,170 @@
       "Mr Rebates": "OK: 2%"
     },
     "MAC Cosmetics": {
-      "Rakuten": "PARSE_FAILED (fetched 1742431 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742430 chars) - kept previous value",
       "TopCashback": "OK: 2%",
       "RebatesMe": "OK: 2%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 1%"
     },
     "Reebok": {
-      "Rakuten": "PARSE_FAILED (fetched 1923645 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1923629 chars) - kept previous value",
       "TopCashback": "OK: 6%",
       "RebatesMe": "OK: 9%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "OK: 6%"
     },
     "New Balance": {
-      "Rakuten": "PARSE_FAILED (fetched 1742409 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1803737 chars) - kept previous value",
       "TopCashback": "OK: 5%",
       "RebatesMe": "OK: 5%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 3%"
     },
     "Under Armour": {
-      "Rakuten": "PARSE_FAILED (fetched 1742419 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742420 chars) - kept previous value",
       "TopCashback": "OK: 5%",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "OK: 6%"
     },
     "DoorDash": {
-      "Rakuten": "PARSE_FAILED (fetched 1907817 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1846490 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
       "RebatesMe": "OK: 8%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "PARSE_FAILED (fetched 23070 chars) - kept previous value"
     },
     "Stuart Weitzman": {
-      "Rakuten": "PARSE_FAILED (fetched 1803780 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1742453 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
       "RebatesMe": "OK: 5%",
       "BeFrugal": "FETCH_FAILED - kept previous value",
       "Mr Rebates": "PARSE_FAILED (fetched 26528 chars) - kept previous value"
     },
     "GameStop": {
-      "Rakuten": "PARSE_FAILED (fetched 1915498 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1854170 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "RebatesMe": "OK: 8%",
-      "Mr Rebates": "PARSE_FAILED (fetched 31835 chars) - kept previous value"
+      "Mr Rebates": "PARSE_FAILED (fetched 31610 chars) - kept previous value"
     },
     "Urban Outfitters": {
       "Rakuten": "FETCH_FAILED - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 206369 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 206362 chars) - kept previous value",
       "BeFrugal": "FETCH_FAILED - kept previous value"
     },
     "Foot Locker": {
-      "Rakuten": "PARSE_FAILED (fetched 1930363 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1930521 chars) - kept previous value",
       "TopCashback": "OK: 4%",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value"
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value"
     },
     "Lowe's": {
-      "Rakuten": "PARSE_FAILED (fetched 1985302 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 219895 chars) - kept previous value",
-      "BeFrugal": "OK: 15%"
+      "Rakuten": "PARSE_FAILED (fetched 1985237 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 219888 chars) - kept previous value",
+      "BeFrugal": "OK: 10%"
     },
     "Ace Hardware": {
-      "Rakuten": "PARSE_FAILED (fetched 1980828 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1919538 chars) - kept previous value",
       "TopCashback": "OK: 4%",
-      "BeFrugal": "OK: 15%"
+      "BeFrugal": "OK: 10%"
     },
     "Nectar": {
-      "Rakuten": "PARSE_FAILED (fetched 1966515 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1966267 chars) - kept previous value",
       "TopCashback": "OK: 12%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "Mr Rebates": "PARSE_FAILED (fetched 19892 chars) - kept previous value"
     },
     "QVC": {
-      "Rakuten": "PARSE_FAILED (fetched 1930045 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1991421 chars) - kept previous value",
       "TopCashback": "OK: 4%",
-      "BeFrugal": "OK: 15%"
+      "BeFrugal": "OK: 10%"
     },
     "Groupon": {
       "Rakuten": "PARSE_FAILED (fetched 1938264 chars) - kept previous value",
-      "TopCashback": "OK: 7%",
-      "BeFrugal": "OK: 15%",
+      "TopCashback": "OK: 10%",
+      "BeFrugal": "OK: 10%",
       "RebatesMe": "OK: 7%",
       "Mr Rebates": "OK: 1%"
     },
     "Bed Bath & Beyond": {
       "Rakuten": "OK: 2%",
       "TopCashback": "OK: 1%",
-      "BeFrugal": "OK: 15%",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value"
+      "BeFrugal": "OK: 10%",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value"
     },
     "Overstock": {
-      "Rakuten": "PARSE_FAILED (fetched 1918113 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1918029 chars) - kept previous value",
       "TopCashback": "OK: 1%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "RebatesMe": "OK: 1%",
       "Mr Rebates": "OK: 1%"
     },
     "Serta": {
-      "Rakuten": "PARSE_FAILED (fetched 1862539 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1923811 chars) - kept previous value",
       "TopCashback": "OK: 5%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "RebatesMe": "OK: 6%"
     },
     "Aveda": {
-      "Rakuten": "PARSE_FAILED (fetched 1911541 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1972616 chars) - kept previous value",
       "TopCashback": "OK: 1%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "RebatesMe": "OK: 9%"
     },
     "Origins": {
-      "Rakuten": "PARSE_FAILED (fetched 1962861 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1963735 chars) - kept previous value",
       "TopCashback": "OK: 1%",
-      "BeFrugal": "OK: 15%"
+      "BeFrugal": "OK: 10%"
     },
     "AliExpress": {
-      "Rakuten": "PARSE_FAILED (fetched 1882987 chars) - kept previous value",
-      "TopCashback": "PARSE_FAILED (fetched 217409 chars) - kept previous value",
-      "BeFrugal": "OK: 15%"
+      "Rakuten": "PARSE_FAILED (fetched 1946684 chars) - kept previous value",
+      "TopCashback": "PARSE_FAILED (fetched 217401 chars) - kept previous value",
+      "BeFrugal": "OK: 10%"
     },
     "Clarins": {
-      "Rakuten": "PARSE_FAILED (fetched 1900416 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1961833 chars) - kept previous value",
       "TopCashback": "OK: 2%",
-      "BeFrugal": "OK: 15%",
+      "BeFrugal": "OK: 10%",
       "RebatesMe": "PARSE_FAILED (fetched 66163 chars) - kept previous value"
     },
     "LegalZoom": {
-      "Rakuten": "PARSE_FAILED (fetched 1866663 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1866909 chars) - kept previous value",
       "TopCashback": "OK: 10%"
     },
     "iHerb": {
-      "Rakuten": "PARSE_FAILED (fetched 1929308 chars) - kept previous value",
-      "TopCashback": "OK: 3%",
-      "BeFrugal": "OK: 15%",
-      "RebatesMe": "OK: 5%"
+      "Rakuten": "PARSE_FAILED (fetched 1991031 chars) - kept previous value",
+      "TopCashback": "OK: 15%",
+      "BeFrugal": "OK: 10%",
+      "RebatesMe": "OK: 8%"
     },
     "Champs Sports": {
-      "Rakuten": "PARSE_FAILED (fetched 1912901 chars) - kept previous value",
-      "TopCashback": "OK: 10%",
-      "BeFrugal": "OK: 15%",
-      "RebatesMe": "PARSE_FAILED (fetched 200681 chars) - kept previous value"
+      "Rakuten": "PARSE_FAILED (fetched 1913169 chars) - kept previous value",
+      "TopCashback": "OK: 6%",
+      "BeFrugal": "OK: 10%",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value"
     },
     "Oriental Trading": {
-      "Rakuten": "PARSE_FAILED (fetched 1901811 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1901804 chars) - kept previous value",
       "TopCashback": "FETCH_FAILED - kept previous value",
-      "BeFrugal": "OK: 15%"
+      "BeFrugal": "OK: 10%"
     },
     "Fenty Beauty": {
-      "Rakuten": "PARSE_FAILED (fetched 1956067 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1894708 chars) - kept previous value",
       "TopCashback": "OK: 6%",
-      "BeFrugal": "OK: 15%",
-      "RebatesMe": "PARSE_FAILED (fetched 205207 chars) - kept previous value"
+      "BeFrugal": "OK: 10%",
+      "RebatesMe": "PARSE_FAILED (fetched 200630 chars) - kept previous value"
     },
     "L'Occitane": {
-      "Rakuten": "PARSE_FAILED (fetched 1951753 chars) - kept previous value",
+      "Rakuten": "PARSE_FAILED (fetched 1951673 chars) - kept previous value",
       "TopCashback": "OK: 5%",
-      "BeFrugal": "OK: 15%"
+      "BeFrugal": "OK: 10%"
     },
     "CruiseBound": {
-      "Rakuten": "PARSE_FAILED (fetched 1861897 chars) - kept previous value"
+      "Rakuten": "PARSE_FAILED (fetched 1923015 chars) - kept previous value"
     },
     "Frame": {
-      "Rakuten": "PARSE_FAILED (fetched 1917147 chars) - kept previous value"
+      "Rakuten": "PARSE_FAILED (fetched 1917108 chars) - kept previous value"
     }
   }
 }
